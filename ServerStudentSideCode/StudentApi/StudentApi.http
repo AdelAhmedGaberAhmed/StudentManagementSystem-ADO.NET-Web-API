@@ -1,0 +1,11 @@
+@StudentApi_HostAddress = http://localhost:5037
+
+GET {{StudentApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{StudentApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
